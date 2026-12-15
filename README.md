@@ -75,7 +75,7 @@ sequenceDiagram
   Ag->>R: POST /cmd {cmd, args} + Bearer token
   R->>R: valida token, escopo e allowlist
   R->>E: WebSocket {type:"cmd", id, cmd, args}
-  E->>E: checa allowlist; para click/type/key adquire trava da URL
+  E->>E: checa allowlist e, para click/type/key, adquire trava da URL
   E->>T: executa ação (tabs, scripting)
   T-->>E: resultado
   E-->>R: {type:"result", id, ok, result}
