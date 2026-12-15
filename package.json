@@ -1,0 +1,38 @@
+{
+  "name": "lemon-agents-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Relay server and Chrome MV3 extension that let multiple cooperating AI agents drive one local browser with per-agent tokens, scopes, allowlists and shared URL locks.",
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "mv3",
+    "relay",
+    "websocket",
+    "browser-automation",
+    "ai-agents",
+    "locks"
+  ],
+  "author": "Paulo Martins (LEMON)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pemartins1970/lemon-agents-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pemartins1970/lemon-agents-bridge/issues"
+  },
+  "homepage": "https://github.com/pemartins1970/lemon-agents-bridge#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "relay": "node relay/server.js",
+    "mock-agent": "node scripts/mock-agent.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "node scripts/test-locks.mjs && node scripts/test-extension-locks.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
