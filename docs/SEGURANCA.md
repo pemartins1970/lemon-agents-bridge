@@ -86,7 +86,7 @@ Comportamentos que são decisão de projeto, não falhas:
 
 - **Agentes `lock-only` sem sessão não têm allowlist.** Eles só acessam rotas de trava e não
   executam comandos no navegador.
-- **Relay sem autenticação nas rotas públicas `/` e `/health`.** `/health` mostra apenas
+- **Relay sem autenticação nas rotas públicas `/` e `/health`.** `/health` mostra only
   `agentConnected` e a allowlist do agente conectado. Não exponha mais dados ali.
 
 ## Boas práticas de uso
