@@ -1,0 +1,26 @@
+[
+  {
+    "token": "REPLACE_WITH_RANDOM_TOKEN_FOR_AGENT_A",
+    "agentId": "agent-a",
+    "role": "agent",
+    "color": "orange"
+  },
+  {
+    "token": "REPLACE_WITH_RANDOM_TOKEN_FOR_AGENT_B",
+    "agentId": "agent-b",
+    "role": "lock-only",
+    "color": "blue"
+  },
+  {
+    "token": "REPLACE_WITH_RANDOM_TOKEN_FOR_LOCKER",
+    "agentId": "locker",
+    "role": "lock-only",
+    "color": "green"
+  },
+  {
+    "token": "REPLACE_WITH_RANDOM_TOKEN_FOR_ADMIN",
+    "agentId": "admin",
+    "role": "admin",
+    "color": "gray"
+  }
+]
